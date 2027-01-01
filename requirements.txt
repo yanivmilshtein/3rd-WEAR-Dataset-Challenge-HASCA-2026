@@ -1,0 +1,10 @@
+# Saved runtime versions printed by notebook 06
+tensorflow==2.20.0
+numpy==2.0.2
+pandas==2.3.3
+# Compatible local pins for splitting, Parquet, plotting and notebook execution
+scikit-learn==1.7.2
+pyarrow==21.0.0
+matplotlib==3.10.6
+seaborn==0.13.2
+jupyterlab==4.4.10

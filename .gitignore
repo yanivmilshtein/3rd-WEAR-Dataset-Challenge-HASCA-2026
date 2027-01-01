@@ -216,3 +216,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# WEAR local data, outputs and authentication
+/.venv*/
+/data/*
+!/data/README.md
+/artifacts/
+/wear_final/
+/wear_preprocessed/
+/notebook5_*/
+.kaggle/
+kaggle.json
+access_token
+.env.*
+*.pem
+*.key
+*.npy
+*.npz
+*.parquet
+*.csv
+*.keras
+*.h5
+*.ckpt*
+*.pkl
+*.pickle
+*.zip
+*.pt
+*.pth
+*.log
+.DS_Store
